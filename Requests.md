@@ -1,0 +1,1 @@
+Do you want to add some features? Create a new [issue](https://github.com/unkn0wn404/antiminer/issues) and i will check it.
